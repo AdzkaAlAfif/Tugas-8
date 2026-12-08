@@ -1,23 +1,45 @@
-# Tugas-8
-
-# VI. TUGAS
-
-# 1. BUATLAH PROGRAM MYPROG.SH YANG MEMPROSES PARAMETER $1. NILAI PARAMETER HARUS BERUPA STRING:
-
-* START
-* STOP
-* STATUS
-* RESTART
-* RELOAD
-
-BILA BUKAN SALAH SATU STRING TERSEBUT, MAKA BERIKAN PESAN ERROR. SEMPURNAKAN PROGRAM DI BAWAH INI UNTUK KEPERLUAN TERSEBUT.
+Nama: M.Adzka Al-Afif
 
 
+NIM: 09011382530141
+
+Tugas Pratikum 8
+
+Tugas 1 – Bash Script Menggunakan Case
+
+
+Buat file program dan masukan kode
+
+
+<img width="800" height="600" alt="1" src="https://github.com/user-attachments/assets/64344095-5b9c-4b82-a728-b0ade654ac90" />
+
+
+Jalankan program dan lakukan pengujian
+
+
+<img width="800" height="600" alt="pengujian" src="https://github.com/user-attachments/assets/896811ad-e1b1-4a65-a82c-03323adea474" />
+
+Tugas 2 – Bash Script Konfirmasi Pilihan (YES, NO, CONTINUE)
+
+
+Buat file confirm.sh
+
+
+<img width="800" height="600" alt="confirmsh" src="https://github.com/user-attachments/assets/6ff87c2d-a041-471b-9553-581b7491c641" />
+
+
+Buat file testp.sh
+
+
+<img width="800" height="600" alt="testpsh" src="https://github.com/user-attachments/assets/f5c36197-c134-4ba9-b4f0-0af9f0ca4515" />
+
+
+Simpan, jalankan, dan lakukan pengujian program
+
+
+<img width="800" height="600" alt="lakukan pengujian program" src="https://github.com/user-attachments/assets/f50bee33-620a-4807-acfd-93bbcb9c2fdf" />
 
 
 
 
 
-# 2. BUAT SEBUAH FUNGSI PADA SCRIPT CONFIRM.SH YANG MEMBERIKAN KONFIRMASI JAWABAN YES, NO ATAU CONTINUE. JIKA JAWABAN YES, MAKA BERI NILAI BALIK 0, NO = 1 DAN CONTINUE = 2. MODIFIKASI KERANGKA PROGRAM BERIKUT UNTUK MEMENUHI PERMINTAAN TERSEBUT.
-
-TEST FUNGSI DI ATAS DENGAN PROGRAM TESTP.SH.
